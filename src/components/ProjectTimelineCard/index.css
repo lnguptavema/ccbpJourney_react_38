@@ -1,0 +1,31 @@
+.imgagePTC {
+  height: 40vh;
+  width: 40vw;
+  margin: 0px;
+}
+.descPTC {
+  margin: 0px;
+}
+.mainCardPTC {
+  height: 70vh;
+  width: 37vw;
+  margin: 0px;
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+}
+.miniCardPTC {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0px;
+}
+a {
+  color: blue;
+  font-size: 20px;
+}
+.card1PTC {
+  display: flex;
+  margin: 0px;
+  justify-content: space-between;
+}
